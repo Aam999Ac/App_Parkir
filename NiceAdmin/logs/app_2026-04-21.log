@@ -1,0 +1,4 @@
+[2026-04-21 09:23:09] [WARNING] Overstay detected | Context: {"plat":"PPO 89","hours":164.71666666666667}
+[2026-04-21 09:24:02] [WARNING] Unregistered vehicle plat attempt | Context: {"plat":"AAA","user_id":5}
+[2026-04-21 20:47:13] [WARNING] Overstay detected | Context: {"plat":"PPO 898","hours":176.35}
+[2026-04-21 20:47:26] [WARNING] Unregistered vehicle plat attempt | Context: {"plat":"AAA 890","user_id":6}

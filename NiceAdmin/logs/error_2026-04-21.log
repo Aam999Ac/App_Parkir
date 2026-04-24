@@ -1,0 +1,35 @@
+[2026-04-21 09:23:56] [User: 5]
+Exception: Exception
+Message: Plat nomor tidak valid atau kosong.
+File: C:\laragon\www\parkir\NiceAdmin\dd_parkir\transaksi\otomatis.php:38
+Stack Trace:
+#0 {main}
+================================================================================
+[2026-04-21 09:24:21] [User: 5]
+Exception: Exception
+Message: Plat nomor tidak valid atau kosong.
+File: C:\laragon\www\parkir\NiceAdmin\dd_parkir\transaksi\otomatis.php:38
+Stack Trace:
+#0 {main}
+================================================================================
+[2026-04-21 20:44:59] [User: 6]
+Exception: Exception
+Message: Plat nomor tidak valid atau kosong.
+File: C:\laragon\www\parkir\NiceAdmin\dd_parkir\transaksi\otomatis.php:38
+Stack Trace:
+#0 {main}
+================================================================================
+[2026-04-21 20:45:03] [User: 6]
+Exception: Exception
+Message: Plat nomor tidak valid atau kosong.
+File: C:\laragon\www\parkir\NiceAdmin\dd_parkir\transaksi\otomatis.php:38
+Stack Trace:
+#0 {main}
+================================================================================
+[2026-04-21 20:46:19] [User: 6]
+Exception: Exception
+Message: Plat nomor tidak valid atau kosong.
+File: C:\laragon\www\parkir\NiceAdmin\dd_parkir\transaksi\otomatis.php:38
+Stack Trace:
+#0 {main}
+================================================================================
